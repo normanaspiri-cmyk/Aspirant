@@ -1,0 +1,18 @@
+{
+  "name": "Zoraph PYQ Studio \u2014 Learn \u00b7 Note \u00b7 Master",
+  "short_name": "Zoraph PYQ",
+  "description": "Untimed PYQ study mode, Gemini in Chrome bridge, Concept Notes Vault, and Timed CBT Mock Simulator.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFF5FF",
+  "theme_color": "#0C2556",
+  "icons": [
+    {
+      "src": "assets/pyq-studio-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
